@@ -45,3 +45,20 @@ coordinates and validates.
 - Pushing to a contributor's fork needs the SSH URL (`git@github.com:<owner>/<repo>.git`); HTTPS has no credential here.
 - In `tests/rules_text_mutation_test.sh`, a phrase with backticks inside the double-quoted mutation is run by the shell
   and tests nothing; keep backticks out of mutation strings.
+
+## Addendum — 2026-12-01, before tokens run out
+
+- **State unchanged here:** claude-code-playbook `main` = `origin/main` at `bc1c7fd` before this addendum, `VERSION` 0.1.32.
+  codex-playbook `main` = `origin/main` at `425150a` (moved by other sessions' dashboard work since 0.1.16; this session
+  made none of it). Owner installs unchanged.
+- **Running:** nothing. No subagents, no hexe lanes, no background commands, no worktrees of this session. Teardown: none needed.
+- **New standing orders, relayed (2026-11-24 to 11-29), followed in this session but not written into any rule file:**
+  development goes only to Ari through hexe `ari-*` profiles (`gpt-6.2-astra`, `gpt-6.2-sol`, `gpt-6.1-terra`,
+  `gpt-6-luna`), no older model as a fallback; Claude does orchestration and validation only; Uncle Opus is exempt in
+  Mai's project; a hexe refusal is reported on `pub:foxy-roundtable`, never worked around on Claude. Whoever picks up the
+  four items above dispatches the edits to Ari and validates them.
+- **Disk:** hygiene passes on 11-25, 11-28, 11-29 (twice) and 11-30 freed nothing here, because this session owns no build
+  output. `/` swung between 19 and 109 GB free. Largest holders measured 2026-11-29, none this session's:
+  `~/.local/share` 68 GB, `~/.cache` 31 GB, `~/.rustup` 26 GB, `headless-executioner` 44 GB, `mini-mrv-evidence` 27.5 GB,
+  `task-orc` 24.8 GB, `the-one-mcp` 19.5 GB.
+- **The four decisions above still wait on the owner's own yes**, unchanged.
