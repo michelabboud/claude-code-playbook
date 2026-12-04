@@ -1,6 +1,6 @@
 # Handoff
 
-**Current seam tape:** [`docs/handoffs/2026-11-26-worktree-lifecycle-and-open-decisions.md`](docs/handoffs/2026-11-26-worktree-lifecycle-and-open-decisions.md) (2026-11-26).
+**Current seam tape:** [`docs/handoffs/2026-12-04-orc-handoff.md`](docs/handoffs/2026-12-04-orc-handoff.md) (2026-12-04), shaped for `hexe-orc`; the history is in [`docs/handoffs/2026-11-26-worktree-lifecycle-and-open-decisions.md`](docs/handoffs/2026-11-26-worktree-lifecycle-and-open-decisions.md).
 Where we are now: 0.1.32 merged and installed; nothing running; four decisions wait on the owner (Codex model table, rule 13.7 Codex port, Stop hook, private-repo Actions rule).
 
 Earlier seam tape: [`docs/handoffs/2026-09-29-hygiene-back-to-back-and-installs.md`](docs/handoffs/2026-09-29-hygiene-back-to-back-and-installs.md).
